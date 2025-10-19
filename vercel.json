@@ -1,0 +1,15 @@
+{
+  "functions": {
+    "api/activate.py": {
+      "memory": 128,
+      "maxDuration": 10
+    }
+  },
+  "routes": [
+    {
+      "src": "/api/activate",
+      "methods": ["POST"],
+      "dest": "/api/activate.py"
+    }
+  ]
+}
